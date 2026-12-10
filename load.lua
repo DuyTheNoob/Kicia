@@ -1673,8 +1673,8 @@ pcall(function() InstanceHandle = getfenv(0).InstanceHandle end)
 if InstanceHandle == nil then pcall(function() InstanceHandle = K.Env.InstanceHandle end) end
 if InstanceHandle == nil then InstanceHandle = { new = function(x) return x end } end
 -- Autoload: queue a re-run for the next teleport.
-local KICIA_RERUN_URL = "https://raw.githubusercontent.com/finwo67/kiciahook-crack/refs/heads/main/kiciahook"
-local KICIA_RERUN_DELAY = 4
+local KICIA_RERUN_URL = "https://raw.githubusercontent.com/DuyTheNoob/Kicia/refs/heads/main/load.lua"
+local KICIA_RERUN_DELAY = 7
 local kiciaAutoQueued = false
 local function kiciaQueueFn()
 return K.fn("queue_on_teleport") or K.fn("queueonteleport")
